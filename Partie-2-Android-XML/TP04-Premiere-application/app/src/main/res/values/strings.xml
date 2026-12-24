@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">TP04 Première application Android</string>
+    <string name="titre_carte">Carte étudiante ISMAGI</string>
+    <string name="filiere_carte">CI 2 · Cycle ingénieur</string>
+    <string name="email_carte">salma.alami@ismagi.ma</string>
+    <string name="image_carte">Photo de la carte étudiante</string>
+    <string name="salma_alami">Salma Alami</string>
+</resources>

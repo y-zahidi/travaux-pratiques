@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">TP09 ListView et groupes</string>
+    <string name="groupes">Groupes</string>
+    <string name="rechercher_un_groupe">Rechercher un groupe</string>
+    <plurals name="effectif_groupe">
+        <item quantity="one">%1$d étudiant</item>
+        <item quantity="other">%1$d étudiants</item>
+    </plurals>
+</resources>

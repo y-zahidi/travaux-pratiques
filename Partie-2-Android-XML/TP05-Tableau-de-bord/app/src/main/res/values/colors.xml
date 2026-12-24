@@ -1,0 +1,7 @@
+<resources>
+    <color name="page_bg">#F4F8F6</color>
+    <color name="ink">#17332A</color>
+    <color name="muted">#62746D</color>
+    <color name="green">#168653</color>
+    <color name="green_dark">#0D5E39</color>
+</resources>

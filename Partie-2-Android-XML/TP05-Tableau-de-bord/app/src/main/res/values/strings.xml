@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">TP05 Tableau de bord</string>
+    <string name="gestion_des_etudiants">Gestion des étudiants</string>
+    <string name="ci_2">CI 2</string>
+    <string name="tableau_de_bord">Tableau de bord</string>
+    <string name="etudiants">Étudiants</string>
+    <string name="groupes">Groupes</string>
+    <string name="notes">Notes</string>
+    <string name="absences">Absences</string>
+    <string name="selectionner_une_rubrique">Sélectionner une rubrique.</string>
+</resources>

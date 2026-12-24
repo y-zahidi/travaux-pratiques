@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">TP12 Vue personnalisée de progression</string>
+    <string name="progression">Progression</string>
+    <string name="progression_0">Progression : 0 %</string>
+    <string name="augmenter_de_10">Augmenter de 10 %</string>
+    <string name="reinitialiser">Réinitialiser</string>
+</resources>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Profil ISMAGI</string>
+    <string name="titre_profil">Mon profil</string>
+    <string name="nom_etudiant">Salma Alami</string>
+    <string name="filiere_etudiant">CI 2 — ISMAGI</string>
+    <string name="action_modifier">Modifier</string>
+    <string name="toast_modification">Modification du profil</string>
+</resources>

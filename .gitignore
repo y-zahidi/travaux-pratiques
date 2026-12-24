@@ -1,0 +1,20 @@
+# Gradle / Kotlin
+.gradle/
+build/
+.kotlin/
+
+# IntelliJ IDEA / Android Studio
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Fichiers propres à la machine et secrets
+local.properties
+*.jks
+*.keystore
+
+# Système
+.DS_Store
+Thumbs.db

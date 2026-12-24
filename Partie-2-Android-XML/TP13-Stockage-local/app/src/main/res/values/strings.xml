@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TP13 Stockage local</string>
+    <string name="carnet_personnel">Carnet personnel</string>
+    <string name="nom">Nom</string>
+    <string name="note_1">Note 1</string>
+    <string name="note_2_bonus">Note 2 (bonus)</string>
+    <string name="enregistrer">Enregistrer</string>
+    <string name="effacer">Effacer</string>
+    <string name="derniere_modification">Dernière modification : %1$s</string>
+    <string name="enregistre">Enregistré</string>
+    <string name="ecriture_impossible">Écriture impossible</string>
+    <string name="donnees_restaurees">Données restaurées</string>
+    <string name="lecture_impossible">Lecture impossible</string>
+    <string name="effacement_impossible">Effacement impossible</string>
+    <string name="efface">Effacé</string>
+</resources>

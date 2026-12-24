@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TP07 Formulaire d’inscription</string>
+    <string name="inscription_etudiant">Inscription étudiant</string>
+    <string name="nom_complet">Nom complet</string>
+    <string name="adresse_e_mail">Adresse e-mail</string>
+    <string name="telephone_ex_0612345678">Téléphone (ex. 0612345678)</string>
+    <string name="filiere">Filière</string>
+    <string name="modalite">Modalité</string>
+    <string name="presentiel">Présentiel</string>
+    <string name="a_distance">À distance</string>
+    <string name="jaccepte_les_conditions_dinscrip">J’accepte les conditions d’inscription</string>
+    <string name="valider">Valider</string>
+</resources>

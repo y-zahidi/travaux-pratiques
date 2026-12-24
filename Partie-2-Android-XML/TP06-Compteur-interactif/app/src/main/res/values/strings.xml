@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">TP06 Compteur interactif</string>
+    <string name="compteur_interactif">Compteur interactif</string>
+    <string name="valeur_0">0</string>
+    <string name="plus_1_appui_long_plus_10">+1 (appui long : +10)</string>
+    <string name="plus_5">+5</string>
+    <string name="moins_1">−1</string>
+    <string name="reinitialiser">Réinitialiser</string>
+    <string name="valeur_compteur">%1$d</string>
+</resources>

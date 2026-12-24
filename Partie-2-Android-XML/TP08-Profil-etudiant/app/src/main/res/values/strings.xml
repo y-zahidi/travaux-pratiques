@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TP08 Profil étudiant</string>
+    <string name="bienvenue">Bienvenue, %1$s !</string>
+    <string name="filiere_profil">Filière : %1$s</string>
+    <string name="pret_profil">Votre profil est prêt.</string>
+    <string name="partager_profil">Partager le profil</string>
+    <string name="profil_etudiant">Profil étudiant</string>
+    <string name="nom">Nom</string>
+    <string name="ouvrir_le_profil">Ouvrir le profil</string>
+    <string name="bienvenue_2">Bienvenue</string>
+    <string name="retour">Retour</string>
+</resources>
